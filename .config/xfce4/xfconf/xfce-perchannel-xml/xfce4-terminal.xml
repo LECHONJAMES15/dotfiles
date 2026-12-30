@@ -1,0 +1,10 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-terminal" version="1.0">
+  <property name="misc-confirm-close" type="bool" value="false"/>
+  <property name="misc-menubar-default" type="bool" value="false"/>
+  <property name="scrolling-on-keystroke" type="bool" value="true"/>
+  <property name="scrolling-bar" type="string" value="TERMINAL_SCROLLBAR_NONE"/>
+  <property name="font-name" type="string" value="Hack Nerd Font Mono Bold Italic 21"/>
+  <property name="encoding" type="string" value="UTF-8"/>
+</channel>
