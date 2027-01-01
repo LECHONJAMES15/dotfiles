@@ -21,6 +21,7 @@ setopt AUTO_CD
 export PATH=$PATH:/usr/games
 
 fetch() {
+  sleep 0.4
   fortune -o -s | cowsay -f tux -W 28 > /tmp/logo.txt
   fastfetch
 }
@@ -29,4 +30,3 @@ alias bat='batcat'
 alias fd='fdfind'
 alias ls='eza --icons'
 alias ll='eza -la --icons'
-alias glances='glances -t 3 --disable-network --disable-ports --disable-diskio --disable-fs --disable-sensors --disable-docker'
